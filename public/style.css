@@ -92,7 +92,8 @@ select {
   font-weight: 400;
 }
 
-[aria-invalid="true"] {
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
   border-color: #c81e1e;
 }
 
