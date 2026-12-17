@@ -1,0 +1,13 @@
+{
+  "name": "contoh-pendaftaran-ekskul",
+  "version": "1.0.0",
+  "description": "Proyek contoh: halaman pendaftaran ekskul futsal dengan validasi server (TIRUAN, tanpa data pribadi).",
+  "main": "server.js",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
